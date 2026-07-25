@@ -95,7 +95,7 @@ const App = () => {
        Every response MUST include ${MENU_FB_LINK} and ${WHATSAPP_LINK} at the end for button logic.`;
 
   try {
-    const response = await fetch("http://localhost:3001/api/chat", {
+    const response = await fetch("https://al-anany-restaurant.vercel.app/api/chat", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
